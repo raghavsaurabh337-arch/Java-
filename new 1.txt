@@ -1,0 +1,5 @@
+1,2,3,4
+1-> simple thali, roti ,rice, dal $2
+2->spical thali , roti , tandur, mathar paneer $3,
+3-> your are choice half $4 -> DalMakhnee, sahaiPaneer, roti rice ect
+4-> default

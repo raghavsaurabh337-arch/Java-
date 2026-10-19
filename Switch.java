@@ -152,7 +152,7 @@
 						number =sc.nextInt();
 							if(number>=0 && number<=3){
 								switch(number)
-								{
+								{ 
 								case 1:
 										System.out.println("1-> simple thali, roti ,rice, dal $2:");
 										break;

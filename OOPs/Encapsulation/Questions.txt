@@ -1,0 +1,30 @@
+Java Encapsulation – 10 Practice Questions
+1. Student Class
+Create a Student class with private variables name, age, and rollNumber. Use getter and setter methods to set and display student details.
+
+2. Bank Account
+Create a BankAccount class with private variables accountHolder, accountNumber, and balance. Create getter and setter methods. Do not allow negative balance.
+
+3. Employee Details
+Create an Employee class with private variables employeeName, employeeId, and salary. Use getter and setter methods. Salary must be greater than zero.
+
+4. ATM Withdrawal
+Create an ATM class with a private variable balance. Create deposit(), withdraw(), and getBalance() methods. Do not allow withdrawal if the balance is insufficient.
+
+5. Mobile Phone
+Create a Mobile class with private variables brand, price, and password. Use getter and setter methods. Do not allow negative prices.
+
+6. Library Management
+Create a Book class with private variables bookName, author, and availableCopies. Create issueBook() and returnBook() methods to manage book availability.
+
+7. Basic Login System
+Create a User class with private variables username and password. Create a login() method that checks whether the entered username and password match the stored credentials.
+
+8. Registration and Login System
+Create a User class with private variables name, email, username, and password. Create register() and login() methods. Validate email and password during registration.
+
+9. Login System with 3 Attempts
+Create a LoginSystem class with private variables username, password, and attempts. Allow only 3 login attempts. Lock the account after 3 incorrect attempts.
+
+10. Bank Management System
+Create a BankAccount class with private variables username, password, accountNumber, and balance. Create login(), deposit(), withdraw(), and checkBalance() methods. Allow banking operations only after successful login.

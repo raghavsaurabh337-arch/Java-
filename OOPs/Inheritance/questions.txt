@@ -1,0 +1,55 @@
+# JAVA INHERITANCE – 20 PRACTICE QUESTIONS
+
+## 1. Single Inheritance
+**Q1. Person Details:** Create a Person class with name and age. Create a Student class that inherits Person. Display student details.
+
+**Q2. Employee Salary:** Create an Employee class with employee ID and name. Create a Manager class that inherits Employee and adds department and salary.
+
+## 2. Multilevel Inheritance
+**Q3. Vehicle System:** Create Vehicle, Car, and ElectricCar classes. Use multilevel inheritance and display all properties.
+
+**Q4. College Management:** Create Person, Teacher, and HOD classes. Each class should inherit from the previous class and have its own properties.
+
+## 3. Hierarchical Inheritance
+**Q5. Animal System:** Create a parent class Animal. Create child classes Dog, Cat, and Cow. Each child should have its own sound method.
+
+**Q6. Bank Employees:** Create a parent class BankEmployee. Create child classes Manager, Cashier, and Accountant. Display their responsibilities.
+
+## 4. Method Overriding
+**Q7. Shape:** Create a Shape class with calculateArea(). Create Circle and Rectangle classes and override the method.
+
+**Q8. Employee Salary:** Create Employee and Developer classes. Use super to access parent variables and constructor.
+
+## 5. Constructor in Inheritance
+**Q9. Vehicle:** Create Vehicle and Bike classes. Add constructors to both and observe their execution order.
+
+## 6. Runtime Polymorphism
+**Q10. Payment:** Create Payment, UPIPayment, CardPayment, and CashPayment classes. Override pay() and call it using a parent reference.
+
+## 7. Access Modifiers
+**Q11. Access Modifiers:** Create a parent class with public, protected, default, and private variables. Create a child class and check which variables can be accessed.
+
+## 8. Final Keyword
+**Q12. Final Class:** Create a final class named Security. Try to inherit it into another class and observe the compiler error.
+
+**Q13. Final Method:** Create a parent class Account with a final method showAccountDetails(). Create a child class and try to override it.
+
+## 9. Multiple Inheritance Using Interfaces
+**Q14. Smartphone:** Create two interfaces Camera and MusicPlayer. Create a SmartPhone class that implements both interfaces.
+
+## 10. Hybrid Inheritance Using Interfaces
+**Q15. Vehicle:** Create an interface Vehicle and another interface ElectricVehicle extending Vehicle. Create classes implementing the interfaces to demonstrate hybrid inheritance.
+
+## 11. Super Method
+**Q16. Bank:** Create a parent class Bank with bankDetails(). Override it in SBI. Call both parent and child methods using super.
+
+# REAL-LIFE PROJECT QUESTIONS
+
+## 12. ATM Banking System
+**Q17.** Create a BankAccount parent class with account number, account holder name, and balance.
+
+Requirements:
+- Deposit money.
+- Withdraw money.
+- Do not allow withdrawal if balance is insufficient.
+- Apply different rules for SavingsAccount and

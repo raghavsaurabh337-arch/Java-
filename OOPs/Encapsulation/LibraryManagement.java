@@ -10,7 +10,7 @@ private int availableCopies=10;
    void issueBook(){
 	   if(availableCopies>0){
 		   this.availableCopies-=1;
-		   System.out.println("YOU ARE BOOK ISSUES DETAIL: "+"Book Id, "+bookId+" Book Name, "+bookName+" Author, "+author);
+		   System.out.println("YOU ARE BOOK ISSUES DETAIL: "+"Book Id, "+bookId+" Book Name, "+bookName+" Author,	 "+author);
 	   }
 	   else {
 		   System.out.println("you are not availabiles book");

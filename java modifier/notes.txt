@@ -4,13 +4,13 @@ Types of Java Modifiers
 
 **1. Access Modifiers**
 
-i. public: Accessible from anywhere.
+		i. public: Accessible from anywhere.
 
-ii. private: Accessible only within the same class.
+		ii. private: Accessible only within the same class.
 
-iii. default: Accessible within the same package.
+		iii. default: Accessible within the same package.
 
-iv. protected: Accessible within the same package and child classes.
+		iv. protected: Accessible within the same package and child classes.
 
 **2. Non-Access Modifiers**
 

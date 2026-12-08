@@ -13,7 +13,7 @@ class SwitchCase{
 					
 					
 					
-				break;
+				
 				case 'B': 
 					System.out.println("Boy");
 				break;

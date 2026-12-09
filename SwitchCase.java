@@ -9,8 +9,16 @@ class SwitchCase{
 		switch(world){
 				case 'A':				
 					System.out.println("Apple");
+<<<<<<< HEAD
 					break;			
 				break;
+=======
+					break;
+					
+					
+					
+				
+>>>>>>> 6cc1a8791c61e70964c2351f9ee381ed2a12757c
 				case 'B': 
 					System.out.println("Boy");
 				break;

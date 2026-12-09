@@ -1,0 +1,64 @@
+# Java Modifiers
+
+Types of Java Modifiers
+
+**1. Access Modifiers**
+
+		i. public: Accessible from anywhere.
+
+		ii. private: Accessible only within the same class.
+
+		iii. default: Accessible within the same package.
+
+		iv. protected: Accessible within the same package and child classes.
+
+**2. Non-Access Modifiers**
+
+		i. final: Cannot be changed or modified.
+
+		ii. static: Belongs to the class, not an object. { classname.methodname();   } 
+
+		iii. abstract: Used to create incomplete classes and methods.
+
+**Getter:** Private variable ki value ko read (get) karne ke liye.
+
+**Setter:** Private variable ki value ko change (set) karne ke liye.
+
+# Java Access Modifiers – 10 Questions
+
+1. Create a Student class with a public variable name and print it.
+2. Create an Employee class with a private variable salary and access it inside the same class.
+3. Create two classes A and B. Declare a default variable in class A and access it from class B.
+4. Create a Person class with a protected variable age and access it from another class in the same package.
+5. Create a Car class with private variables brand and price. Print them using a method.
+6. Create a BankAccount class with a private variable balance. Access it using a public getter method.
+7. Create a parent class Animal with a protected variable name. Create a child class Dog and access the variable.
+8. Create a Mobile class with a public method and a private method. Call both methods inside the same class.
+9. Create a School class with a default variable schoolName. Access it from another class in the same package.
+10. Create an Account class with a private variable accountNumber. Try to access it directly from another class and observe the error.
+
+							# Java Non-Access Modifiers – 15 Practice Questions
+
+**1. STATIC (5 Questions)**
+
+1. Create a Student class with a static variable collegeName. Access it using the class name without creating an object.
+2. Create a Calculator class with a static method add() that takes two numbers and returns their sum.
+3. Create a Counter class with a static variable count. Create 3 objects and increase count each time. Display the total count.
+4. Create an Employee class with a static variable companyName and a non-static variable employeeName. Display both.
+5. Create a Bank class with a static method bankDetails() and a non-static method accountDetails(). Call both methods.
+
+**2. FINAL (5 Questions)**
+
+1. Create a Student class with a final variable rollNumber. Initialize it and print its value.
+2. Create a final variable PI = 3.14. Try to change its value and observe the error.
+3. Create a Parent class with a final method display(). Try to override it in a Child class.
+4. Create a final class Vehicle. Try to inherit it using another class.
+5. Create a BankAccount class with a final variable accountNumber and a constructor to initialize it. Display the account number.
+
+**3. ABSTRACT (5 Questions)**
+
+1. Create an abstract class Animal with an abstract method sound(). Create a Dog class and implement the method.
+2. Create an abstract class Shape with an abstract method area(). Create Circle and Rectangle classes and calculate their areas.
+3. Create an abstract class Vehicle with an abstract method start(). Implement it in Car and Bike classes.
+4. Create an abstract class Employee with an abstract method calculateSalary(). Implement it in Manager and Developer classes.
+5. Create an abstract class Bank with an abstract method getInterestRate(). Implement it in SBI and HDFC classes.

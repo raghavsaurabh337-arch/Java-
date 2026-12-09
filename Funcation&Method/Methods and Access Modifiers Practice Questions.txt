@@ -1,0 +1,11 @@
+Java Methods – 10 Practice Questions
+1. Create a Calculator class with 2 static methods and 2 non-static methods for addition, subtraction, multiplication and division.
+2. Create a Student class with a public method display() and a private method showMarks(). Access both methods.
+3. Create a NumberCheck class with a static method isEven() and a non-static method isOdd().
+4. Create a MathOperation class with a public method square() and a private method cube().
+5. Create a BankAccount class with a static method bankName() and non-static methods deposit() and withdraw().
+6. Create two classes A and B. Create a public method in class A and access it from class B.
+7. Create a Test class with a private method show(). Access it using a public method of the same class.
+8. Create an ArrayOperation class with a static method to find the largest element and a non-static method to find the smallest element.
+9. Create an Employee class with public, private, static and non-static methods. Access all methods according to their rules.
+10. Create two classes Calculator and Main. Create static and non-static methods in Calculator and call them from Main.

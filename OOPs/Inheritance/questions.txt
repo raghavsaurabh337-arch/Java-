@@ -1,0 +1,188 @@
+JAVA INHERITANCE – 20 PRACTICE QUESTIONS
+Level: Beginner to Advanced + Real-Life Projects
+
+1. SINGLE INHERITANCE – PERSON DETAILS
+Create a Person class with name and age. Create a Student class that inherits Person. Display student details.
+
+2. SINGLE INHERITANCE – EMPLOYEE SALARY
+Create an Employee class with employee ID and name. Create a Manager class that inherits Employee and adds department and salary.
+
+3. MULTILEVEL INHERITANCE – VEHICLE SYSTEM
+Create Vehicle, Car, and ElectricCar classes. Use multilevel inheritance and display all properties.
+
+4. MULTILEVEL INHERITANCE – COLLEGE MANAGEMENT
+Create Person, Teacher, and HOD classes.
+Requirements:
+- Person: name, age, address.
+- Teacher: employee ID, subject, salary.
+- HOD: department name, total teachers, department budget.
+- Use constructors and super().
+- Display all inherited properties.
+
+5. MULTILEVEL INHERITANCE – ONLINE SHOPPING
+Create Product, ElectronicProduct, and SmartPhone classes.
+Requirements:
+- Product: ID, name, price.
+- ElectronicProduct: warranty, brand.
+- SmartPhone: RAM, storage, battery capacity.
+- Calculate discount and final price.
+- Display all properties.
+
+6. HIERARCHICAL INHERITANCE – BANK EMPLOYEES
+Create BankEmployee as parent and Manager, Cashier, Accountant as child classes.
+Requirements:
+- Common employee ID, name, salary.
+- Manager: approve loans.
+- Cashier: deposit and withdrawal.
+- Accountant: calculate interest.
+- Override work() in all child classes.
+
+7. HIERARCHICAL INHERITANCE – HOSPITAL
+Create HospitalPerson as parent and Doctor, Patient, Nurse as child classes.
+Requirements:
+- Common name, age, ID.
+- Doctor: specialization and fees.
+- Patient: disease and room number.
+- Nurse: shift and department.
+- Override displayDetails().
+
+8. METHOD OVERRIDING – SHAPE CALCULATOR
+Create Shape with calculateArea().
+Create Circle, Rectangle, and Triangle child classes.
+Override calculateArea() and calculate their actual areas.
+Use runtime polymorphism.
+
+9. METHOD OVERRIDING – EMPLOYEE SALARY
+Create Employee as parent and Developer and Manager as child classes.
+Requirements:
+- Employee: name, ID, basic salary.
+- Developer: project bonus.
+- Manager: team bonus.
+- Use super().
+- Override calculateSalary().
+- Display final salary.
+
+10. CONSTRUCTOR IN INHERITANCE – VEHICLE
+Create Vehicle as parent and Bike as child.
+Requirements:
+- Vehicle: registration number, brand.
+
+
+
+
+Java Inheritance – 5 Practice Questions
+Q1. Multiple Inheritance – College Management
+- Interfaces: Student, Sports.
+- Class: CollegeStudent.
+- Display student and sports details.
+Q2. Multiple Inheritance – Bank Management
+- Interfaces: Bank, Loan.
+- Class: Customer.
+- Display bank details and calculate loan interest.
+# JAVA INHERITANCE – REAL WORLD PROJECT PRACTICE
+
+## Q3. MULTIPLE INHERITANCE – VEHICLE MANAGEMENT SYSTEM
+
+Real-Life Example: Car Manufacturing Company
+
+Interfaces:
+1. Engine
+   - startEngine()
+   - stopEngine()
+   - engineDetails()
+   - calculateFuelConsumption()
+
+2. MusicSystem
+   - turnOnMusic()
+   - turnOffMusic()
+   - changeVolume()
+   - playMusic()
+
+Class: Car implements Engine, MusicSystem
+
+Variables:
+- carNumber
+- brand
+- model
+- engineType
+- engineCapacity
+- fuelCapacity
+- currentFuel
+- musicBrand
+- volume
+
+Requirements:
+1. Create parameterized constructor.
+2. Display complete car details.
+3. Start and stop engine.
+4. Calculate fuel consumption.
+5. Check available fuel.
+6. Turn music system ON/OFF.
+7. Increase or decrease volume.
+8. Play different music modes.
+9. Display engine and music system details.
+10. Validate fuel and volume.
+
+--------------------------------------------------
+
+## Q4. HYBRID INHERITANCE – HOSPITAL MANAGEMENT SYSTEM
+
+Real-Life Example: Hospital Senior Doctor Management
+
+Inheritance Structure:
+
+HospitalPerson
+      |
+    Doctor
+      |
+  SeniorDoctor
+   /       
+ Duty     Salary
+Interface Interface
+
+Parent Class: HospitalPerson
+
+Variables:
+- personName
+- age
+- gender
+- address
+- contactNumber
+
+Child Class: Doctor extends HospitalPerson
+
+Variables:
+- doctorId
+- specialization
+- experience
+- department
+
+Interfaces:
+
+1. Duty
+   - assignDuty()
+   - checkDutyHours()
+   - displayDutySchedule()
+
+2. Salary
+   - calculateSalary()
+   - calculateBonus()
+   - displaySalarySlip()
+
+Final Class:
+SeniorDoctor extends Doctor implements Duty, Salary
+
+Requirements:
+1. Use constructors in all classes.
+2. Use super() to initialize parent properties.
+3. Display all inherited properties.
+4. Assign morning/evening/night shifts.
+5. Calculate total duty hours.
+6. Calculate basic salary.
+7. Add experience-based bonus.
+8. Calculate final salary.
+9. Generate salary slip.
+10. Validate doctor experience and salary.
+11. Display complete senior doctor profile.
+
+--------------------------------------------------

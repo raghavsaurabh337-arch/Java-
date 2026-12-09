@@ -1,0 +1,26 @@
+JAVA POLYMORPHISM – 5 BASIC PRACTICE QUESTIONS
+
+Q1. Animal Sound
+Create Animal parent class and Dog, Cat child classes.
+- Create same method animalSound().
+- Display different sounds using method overriding.
+
+Q2. Vehicle Management
+Create Vehicle parent class and Car, Bike child classes.
+- Create same method start().
+- Display different starting methods.
+
+Q3. Employee Salary
+Create Employee parent class and Manager, Developer child classes.
+- Create same method calculateSalary().
+- Calculate different salaries using overriding.
+
+Q4. Shape Calculator
+Create Shape class.
+- Create area() method.
+- Overload area() for Circle, Rectangle and Square calculations using different parameters.
+
+Q5. Bank Interest
+Create Bank parent class and SBI, HDFC child classes.
+- Create same method getInterestRate().
+- Display different interest rates using method overriding.

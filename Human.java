@@ -1,11 +1,12 @@
+import java.util.Scanner;
 class Human
 {
 	public static void main(String []args)
 	{
-		int Age;
+		int age;
 		Scanner sc=new Scanner(System.in);
 		System.out.println("Enter the age og Human :");
-		Age =sc.nextInt();
+		age =sc.nextInt();
 		if(18<=age&&30>=age){
 			System.out.println("Don't Vaild ");
 			

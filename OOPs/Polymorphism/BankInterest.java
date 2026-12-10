@@ -1,44 +1,45 @@
-/*
 
-Q5. Bank Interest
-Create Bank parent class and SBI, HDFC child classes.
-- Create same method getInterestRate().
-- Display different interest rates using method overriding.
+class Bank {
+    int amount;
 
-*/
+    Bank(int amount) {
+        this.amount = amount;
+    }
 
-class Bank{
-	int amount;
-	Bank(int amount){
-		this.amount=amount;
-		
-	}
-	int getInterestRate(int amount){
-		return amount;
-	}
-
+    double getInterestRate() {
+        return 0;
+    }
 }
-class SBI extends Bank{
-	SBI(int amount){
-		super(amount);
-		double interest=3*amount/100;
-	}
+
+class SBI extends Bank {
+    SBI(int amount) {
+        super(amount);
+    }
+
+    @Override
+    double getInterestRate() {
+        return amount * 3 / 100.0;
+    }
 }
-class HDFC extends SBI{
-		HDFC(int amount){
-		super(amount);
-		double interes=5*amount/100;
-	}
+
+class HDFC extends Bank {
+    HDFC(int amount) {
+        super(amount);
+    }
+
+    @Override
+    double getInterestRate() {
+        return amount * 5 / 100.0;
+    }
 }
-class BankInterest extends SBI, HDFC{
-	void display(){
-		System.out.println("SBI"+interest);
-		System.out.println("SBI"+interes);
-		
-	}
-	public static void main(String[] args){
-		BankInterest obj=new BankInterest(2212);
-		obj.display();
-		
-	}
+
+class BankInterest {
+    public static void main(String[] args) {
+
+        SBI sbi = new SBI(2212);
+        HDFC hdfc = new HDFC(2212);
+
+        System.out.println("SBI Interest: " + sbi.getInterestRate());
+        System.out.println("HDFC Interest: " + hdfc.getInterestRate());
+    }
 }

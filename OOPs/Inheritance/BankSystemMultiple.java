@@ -126,11 +126,6 @@ Do not copy code from the internet.
 TARGET: Complete the project independently using Multiple Inheritance concepts.
 
 */
-
-
-
-
-*/
 interface Account {
 
 	void accountDetails();

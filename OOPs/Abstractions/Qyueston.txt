@@ -1,0 +1,25 @@
+/*Java Abstraction – 10 Questions (Exam Pattern)
+Q1. Create an abstract class Vehicle with abstract method start() and normal method stop(). Create a child class Car and implement the abstract method.
+
+Q2. Create an abstract class Animal with abstract method sound(). Create two child classes Dog and Cat and display their sounds using method overriding.
+
+Q3. Create an abstract class Bank with abstract method getInterestRate(). Create child classes SBI and HDFC and return different interest rates.
+
+Q4. Create an abstract class Shape with abstract method area(). Create child classes Circle and Rectangle and calculate their areas.
+
+Q5. Create an abstract class Employee with variables employeeName and salary. Create an abstract method calculateSalary() and implement it in Manager and Developer classes.
+
+Q6. Create an abstract class Payment with abstract method makePayment(). Create child classes UPI, CreditCard and NetBanking and implement different payment methods.
+
+Q7. Create an abstract class Hospital with variables hospitalName and address. Create an abstract method treatment(). Inherit it in Doctor and Nurse classes using parameterized constructors and super().
+
+Q8. Create an abstract class Mobile with abstract methods call() and camera(). Create child classes Samsung and iPhone and implement both methods.
+
+Q9. Create an abstract class Payment with a private variable amount, getter method and abstract method processPayment(). Create child classes UPI and Card and display payment details.
+
+Q10. Create an abstract class Person with variables name and age and abstract method displayRole(). Create child classes Student and Teacher using parameterized constructors, super() and method overriding.
+
+
+*/
+
+

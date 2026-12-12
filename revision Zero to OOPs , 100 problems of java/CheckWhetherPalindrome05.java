@@ -6,6 +6,7 @@ public static void main(String[] args){
 	System.out.println("Enter the number:");
 	int number=sc.nextInt();
 	 String str = String.valueOf(number);
+	 	String str=String.valueOf(number);
 	int start=0;
 	int last=str.length()-1;
 	for(int i=0;i<str.length()/2;i++){

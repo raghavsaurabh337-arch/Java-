@@ -24,6 +24,7 @@ class SumOfDigits09 {
 		count=str.length();
 		System.out.println("count of number"+count);
 		System.out.println(str);
+		
 			
 	
 	}

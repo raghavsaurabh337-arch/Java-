@@ -17,21 +17,14 @@ class FindMissingNumber{
 		
 		// user values print 
 		int i;
-		for(i=0;i<size;i++){
-			System.out.println(" values :  "+arr[i]);
+		for(i=0;i<size;i++){		
+			
+		}
+		System.out.println(" values :  "+arr[size-1]);
+		for(int p=0;p<arr[arr.length-1];p++){
+			System.out.print("find values; "+arr[p]);
 		}
 		
-		boolean find=false;
-		int p;
-		for( p=0;p<=arr[size-1];p++){
-		System.out.println("Array last values print; "+arr[p]);
-			if(i==arr[p]){
-				find=true;
-			}
-		}
-			if(!find){
-				System.out.println("MIssing values : "+find);
-			}
 		
 		
 	}

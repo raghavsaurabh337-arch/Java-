@@ -11,9 +11,22 @@ class CountVowels{
 			if(name.charAt(i)=='a' || name.charAt(i)=='e' || name.charAt(i)=='i' || name.charAt(i)=='o' || name.charAt(i)=='u'){
 				vowels++;
 				System.out.print("\nVowels "+name.charAt(i));
+			}else if(name.charAt(i)>='0' && name.charAt(i)<='9'){
+				digits++;
+				System.out.print(name.charAt(i)+"  ");
 			}
-			
+			else if(name.charAt(i)>='a'&& name.charAt(i)<='z'){
+				consonants++;
+					System.out.print(name.charAt(i)+"  ");
+			}
+			else{
+				specialcharacters++;
+					System.out.print(name.charAt(i)+"  ");
+			}
 		}
-		System.out.print("Total count   	"+vowels);
+		System.out.print("Total count vowels   	"+vowels);
+		System.out.println("Total count   digits	"+digits);
+		System.out.println("Total count  consonants 	"+consonants);
+		System.out.println("Total count  special characters 	"+specialcharacters);
 	}
 }
